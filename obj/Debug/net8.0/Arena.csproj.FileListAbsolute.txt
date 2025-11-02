@@ -1,0 +1,6 @@
+C:\Users\Mohammad Mahdi\RiderProjects\Arena\obj\Debug\net8.0\Arena.csproj.AssemblyReference.cache
+C:\Users\Mohammad Mahdi\RiderProjects\Arena\obj\Debug\net8.0\Arena.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohammad Mahdi\RiderProjects\Arena\obj\Debug\net8.0\Sentry.Attributes.cs
+C:\Users\Mohammad Mahdi\RiderProjects\Arena\obj\Debug\net8.0\Arena.AssemblyInfoInputs.cache
+C:\Users\Mohammad Mahdi\RiderProjects\Arena\obj\Debug\net8.0\Arena.AssemblyInfo.cs
+C:\Users\Mohammad Mahdi\RiderProjects\Arena\obj\Debug\net8.0\Arena.csproj.CoreCompileInputs.cache
