@@ -6,6 +6,30 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <PropertyGroup>
+        <PackageId>Arena</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>Mohammad Mahdi Moghaddam</Authors>
+        <Description>High performance messaging abstraction over MassTransit.</Description>
+        <RepositoryUrl>https://github.com/Moghaddm/Arena</RepositoryUrl>
+        <PackageProjectUrl>https://github.com/Moghaddm/Arena</PackageProjectUrl>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageTags>rabbitmq;masstransit;messaging;microservices</PackageTags>
+        <PackageIcon>icon.png</PackageIcon>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+        <PublishRepositoryUrl>true</PublishRepositoryUrl>
+        <EmbedUntrackedSources>true</EmbedUntrackedSources>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="README.md" Pack="true" PackagePath="\"/>
+        <None Include="icon.png" Pack="true" PackagePath="\"/>
+    </ItemGroup>
+
     <ItemGroup>
         <PackageReference Include="MassTransit" Version="8.5.3"/>
         <PackageReference Include="MassTransit.RabbitMQ" Version="8.5.3"/>
